@@ -1,0 +1,9 @@
+[
+ ["radiology.pdf",80,"A patient has hypertension and alternating constrictions and dilations of the renal artery. Which disorder does the source describe?","Fibromuscular dysplasia",["Fibromuscular dysplasia","Presents with hypertension.","Renal artery : Constrictions + dilations."]],
+ ["dermatology.pdf",23,"A patient has red, scaly papules and plaques on the extensor surfaces, with silvery-white scales. Which variant is illustrated?","Chronic plaque psoriasis",["Chronic plaque psoriasis","Red, scaly papules + plaques.","Silvery-white.","Extensors"]],
+ ["paediatrics.pdf",30,"An infant has macrocephaly, a bulging fontanelle, prominent scalp veins and a sunset appearance of the eyes. Which condition is described?","Congenital Hydrocephalus",["Congenital Hydrocephalus","Macrocephaly","Bulging fontanelle.","Prominent scalp veins.","Sunset appearance"]],
+ ["radiology.pdf",50,"A patient reports cough with hemoptysis and recurrent chest infections. HRCT shows parallel enlarged bronchi. Which condition fits the source description?","Bronchiectasis",["Bronchiectasis","Cough with hemoptysis.","Recurrent chest infections.","Parallel enlarged bronchi."]],
+ ["radiology.pdf",14,"A patient's contrast study shows a bird beak sign. Which condition is linked to this finding on the cited page?","Achalasia cardia",["Bird beak sign","Achalasia cardia"]],
+ ["paediatrics.pdf",13,"A newborn is assessed at one and five minutes after birth. Which score does the source use to assess physical condition?","APGAR Score",["APGAR Score","Assessment of physical condition (1 min and 5 mins after birth)."]],
+ ["ophthalmology.pdf",62,"A patient has secondary open-angle glaucoma with Krukenberg spindles on the corneal endothelium. Which subtype is described?","Pigmentary",["Pigmentary","Presents as 2° open angle glaucoma.","Krukenberg spindles : On corneal endothelium."]]
+]
